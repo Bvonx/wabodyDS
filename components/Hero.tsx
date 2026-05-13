@@ -1,5 +1,6 @@
 'use client'
 import { useEffect, useRef, useState } from 'react'
+import Link from 'next/link'
 import { ChevronDown, Shield, Award, Users } from 'lucide-react'
 import { fetchSiteSettings } from '@/lib/supabase'
 
@@ -299,9 +300,9 @@ export default function Hero() {
             </p>
 
             <div className="anim-hidden delay-400" style={{ display: 'flex', gap: '12px', flexWrap: 'wrap', marginBottom: '48px' }}>
-              <a href="#contact" className="btn-red">
+              <Link href="/register" className="btn-red">
                 Register Today
-              </a>
+              </Link>
               <a href="tel:0721913088" className="btn-outline">
                 📞 Call Now
               </a>
@@ -383,13 +384,13 @@ export default function Hero() {
                   </div>
                 ))}
 
-                <a
-                  href="#contact"
+                <Link
+                  href="/register"
                   className="btn-red"
                   style={{ width: '100%', justifyContent: 'center', marginTop: '20px', borderRadius: '8px' }}
                 >
                   Register Today
-                </a>
+                </Link>
               </div>
 
               {/* Floating badge */}

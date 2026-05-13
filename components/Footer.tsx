@@ -1,6 +1,7 @@
 'use client'
 
-import { Phone, MapPin } from 'lucide-react'
+import Link from 'next/link'
+import { Phone, MapPin, Facebook } from 'lucide-react'
 import { TikTokIcon, InstagramIcon, WhatsAppIcon } from './SocialIcons'
 
 export default function Footer() {
@@ -21,8 +22,8 @@ export default function Footer() {
             Register today and take the first step toward your driving license.
           </p>
           <div style={{ display: 'flex', gap: '12px', justifyContent: 'center', flexWrap: 'wrap' }}>
-            <a
-              href="#contact"
+            <Link
+              href="/register"
               style={{
                 background: 'white', color: 'var(--red)',
                 padding: '14px 32px',
@@ -36,7 +37,7 @@ export default function Footer() {
               onMouseLeave={e => e.currentTarget.style.transform = 'translateY(0)'}
             >
               📝 Enroll Now
-            </a>
+            </Link>
             <a
               href="tel:0721913088"
               style={{
@@ -88,6 +89,7 @@ export default function Footer() {
             </p>
             <div style={{ display: 'flex', gap: '10px' }}>
               {[
+                { href: 'https://www.facebook.com/groups/646629615493305/posts/2063008437188742/', icon: <Facebook size={18} />, title: 'Facebook' },
                 { href: 'https://www.tiktok.com/@wabodydrivingschool', icon: <TikTokIcon size={18} color="white" />, title: 'TikTok' },
                 { href: 'https://www.instagram.com/wabody_driving_school/', icon: <InstagramIcon size={18} color="white" />, title: 'Instagram' },
                 { href: 'https://wa.me/254746641706?text=Hi%20Wabody%20Driving%20School!%20I%27d%20like%20to%20register%20for%20driving%20lessons.', icon: <WhatsAppIcon size={18} color="white" />, title: 'WhatsApp' },
@@ -106,6 +108,7 @@ export default function Footer() {
                     fontSize: '1.1rem',
                     transition: 'all 0.3s ease',
                     textDecoration: 'none',
+                    color: 'white'
                   }}
                   onMouseEnter={e => e.currentTarget.style.background = 'var(--red)'}
                   onMouseLeave={e => e.currentTarget.style.background = 'rgba(255,255,255,0.08)'}

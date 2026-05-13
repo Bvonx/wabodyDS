@@ -15,11 +15,11 @@ export default function Navbar() {
 
   const navLinks = [
     { href: '/', label: 'Home' },
-    { href: '#about', label: 'About' },
-    { href: '#courses', label: 'Courses' },
-    { href: '#schedule', label: 'Schedule' },
-    { href: '#locations', label: 'Locations' },
-    { href: '#contact', label: 'Contact' },
+    { href: '/#about', label: 'About' },
+    { href: '/courses', label: 'Courses' },
+    { href: '/#schedule', label: 'Schedule' },
+    { href: '/#locations', label: 'Locations' },
+    { href: '/#contact', label: 'Contact' },
   ]
 
   return (
@@ -81,7 +81,7 @@ export default function Navbar() {
           {/* Desktop nav */}
           <div className="hidden md:flex items-center gap-1">
             {navLinks.map((link) => (
-              <a
+              <Link
                 key={link.href}
                 href={link.href}
                 style={{
@@ -98,22 +98,22 @@ export default function Navbar() {
                 }}
                 className="hover:text-[var(--red)] nav-link"
                 onMouseEnter={e => {
-                  const el = e.currentTarget
+                  const el = e.currentTarget as HTMLElement
                   el.style.color = 'var(--red)'
                   el.style.background = 'rgba(0,0,0,0.04)'
                 }}
                 onMouseLeave={e => {
-                  const el = e.currentTarget
+                  const el = e.currentTarget as HTMLElement
                   el.style.color = 'var(--dark)'
                   el.style.background = 'transparent'
                 }}
               >
                 {link.label}
-              </a>
+              </Link>
             ))}
-            <a href="#contact" className="btn-red ml-4" style={{ padding: '10px 24px', fontSize: '0.85rem' }}>
+            <Link href="/register" className="btn-red ml-4" style={{ padding: '10px 24px', fontSize: '0.85rem' }}>
               Book Now
-            </a>
+            </Link>
           </div>
 
           {/* Mobile menu btn */}
@@ -139,7 +139,7 @@ export default function Navbar() {
         >
           <div className="px-4 py-4 flex flex-col gap-1">
             {navLinks.map((link) => (
-              <a
+              <Link
                 key={link.href}
                 href={link.href}
                 onClick={() => setIsOpen(false)}
@@ -152,10 +152,11 @@ export default function Navbar() {
                   textTransform: 'uppercase',
                   padding: '12px 8px',
                   borderBottom: '1px solid rgba(0,0,0,0.05)',
+                  display: 'block'
                 }}
               >
                 {link.label}
-              </a>
+              </Link>
             ))}
             <a
               href="tel:0721913088"

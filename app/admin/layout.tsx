@@ -39,7 +39,7 @@ export default function AdminLayout({
 
   const handleLogin = (e: React.FormEvent) => {
     e.preventDefault()
-    if (passcode === 'wabody-admin-2026') {
+    if (passcode === 'WINNER') {
       sessionStorage.setItem('wabody_admin_auth', 'true')
       setIsAuthenticated(true)
       setError(false)

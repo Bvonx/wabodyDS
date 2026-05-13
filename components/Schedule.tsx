@@ -62,6 +62,7 @@ export default function Schedule() {
   return (
     <section
       id="schedule"
+      ref={ref}
       className="py-16 md:py-24"
       style={{ background: 'white' }}
     >

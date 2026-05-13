@@ -60,8 +60,8 @@ export default function CarShowcase() {
           }}
         >
           <Image 
-            src="/wabody-van-real.png" 
-            alt="Wabody Driving School Real Van" 
+            src="/wabody-van-premium.png" 
+            alt="Wabody Driving School Premium Van" 
             fill
             className="object-cover"
             sizes="(max-width: 768px) 100vw, 1200px"
