@@ -1,6 +1,6 @@
 'use client'
 import { useEffect, useRef } from 'react'
-import { Clock, User, Users, Star, ChevronRight } from 'lucide-react'
+import { Clock, User, Users, Star, ChevronRight, AlertTriangle } from 'lucide-react'
 
 export default function Courses() {
   const ref = useRef<HTMLElement>(null)
@@ -28,38 +28,61 @@ export default function Courses() {
 
   const courses = [
     {
-      icon: '🚗',
-      title: 'Beginner\'s Course',
-      subtitle: 'Perfect for first-timers',
-      desc: 'Start from scratch with our comprehensive beginner program. Learn vehicle controls, road rules, basic maneuvers, and build the confidence to drive safely on Nairobi roads.',
-      features: ['Vehicle familiarization', 'Basic road rules & signs', 'Parking techniques', 'Town & highway driving'],
+      icon: '🏍️',
+      title: 'Class A2 — Motorbike',
+      subtitle: 'Two-wheeler license',
+      price: '10,000',
+      desc: 'Get your motorbike license with comprehensive training covering road rules, defensive riding, and practical on-road experience across Nairobi.',
+      features: ['Motorbike handling basics', 'Road rules & highway code', 'Defensive riding skills', 'NTSA test preparation'],
       type: 'Group or Private',
-      duration: 'Flexible',
+      duration: 'Full program',
       popular: false,
       color: 'var(--blue)',
     },
     {
-      icon: '⭐',
-      title: 'Full License Package',
+      icon: '🚗',
+      title: 'Class B — Light Vehicle',
       subtitle: 'Most popular choice',
-      desc: 'Our flagship program covering everything from theory to practical — structured specifically to prepare you for the NTSA driving test and life on the road.',
-      features: ['Complete theory sessions', 'Highway code mastery', 'NTSA test preparation', 'Mock driving exam'],
+      price: '15,000',
+      desc: 'Our flagship program for automatic & manual light vehicles. Complete theory-to-practical training structured to prepare you for the NTSA driving test and confident road driving.',
+      features: ['Manual & Automatic training', 'Complete theory sessions', 'NTSA test preparation', 'Town & highway driving'],
       type: 'Group or Private',
       duration: 'Full program',
       popular: true,
       color: 'var(--red)',
     },
     {
-      icon: '🎯',
-      title: 'Private Lessons',
-      subtitle: 'One-on-one training',
-      desc: 'Prefer personal attention? Our private driving lessons give you dedicated time with an instructor to focus on your specific weaknesses and build skills faster.',
-      features: ['1-on-1 with instructor', 'Custom lesson plan', 'Flexible scheduling', 'Faster skill progression'],
-      type: 'Private Only',
-      duration: 'Per session',
+      icon: '🚐',
+      title: 'Class B3 — PSV',
+      subtitle: 'Public service vehicle',
+      price: '10,000',
+      desc: 'Professional PSV training for those looking to drive matatus and public service vehicles. Covers all NTSA requirements and practical road experience.',
+      features: ['PSV regulations & rules', 'Passenger safety training', 'Route navigation skills', 'PSV endorsement prep'],
+      type: 'Group or Private',
+      duration: 'Full program',
       popular: false,
       color: '#059669',
     },
+    {
+      icon: '🚛',
+      title: 'Class D1 — Van',
+      subtitle: 'Van / light commercial',
+      price: '10,000',
+      desc: 'Specialized van driving course covering vehicle handling, cargo safety, and all NTSA requirements for commercial van operation on Kenyan roads.',
+      features: ['Van handling & control', 'Cargo safety basics', 'Commercial driving rules', 'NTSA test preparation'],
+      type: 'Group or Private',
+      duration: 'Full program',
+      popular: false,
+      color: '#D97706',
+    },
+  ]
+
+  const ntsaFees = [
+    { item: 'PDL (Provisional Driving License)', fee: '750' },
+    { item: 'Test Application Fee', fee: '1,050' },
+    { item: 'Assessment Fee', fee: '2,000' },
+    { item: 'Interim License', fee: '750' },
+    { item: 'Smart Card Driving License', fee: '3,050' },
   ]
 
   return (
@@ -109,7 +132,7 @@ export default function Courses() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           {courses.map((course, i) => (
             <div
               key={i}
@@ -153,7 +176,7 @@ export default function Courses() {
 
               <div style={{
                 fontFamily: 'Bebas Neue',
-                fontSize: '1.6rem',
+                fontSize: '1.5rem',
                 color: course.popular ? 'var(--dark)' : 'white',
                 letterSpacing: '0.03em',
                 lineHeight: 1,
@@ -168,14 +191,35 @@ export default function Courses() {
                 color: course.color,
                 letterSpacing: '0.1em',
                 textTransform: 'uppercase',
-                marginBottom: '16px',
+                marginBottom: '12px',
               }}>
                 {course.subtitle}
               </div>
 
+              {/* Price */}
+              <div style={{
+                fontFamily: 'Bebas Neue',
+                fontSize: '2.2rem',
+                color: course.popular ? 'var(--red)' : 'white',
+                lineHeight: 1,
+                marginBottom: '4px',
+              }}>
+                KSh {course.price}
+              </div>
+              <div style={{
+                fontFamily: 'Barlow Condensed',
+                fontSize: '0.72rem',
+                color: course.popular ? '#9CA3AF' : 'rgba(255,255,255,0.4)',
+                letterSpacing: '0.1em',
+                textTransform: 'uppercase',
+                marginBottom: '16px',
+              }}>
+                Full Course Fee
+              </div>
+
               <p style={{
                 color: course.popular ? '#4B5563' : 'rgba(255,255,255,0.6)',
-                fontSize: '0.9rem',
+                fontSize: '0.85rem',
                 lineHeight: 1.7,
                 marginBottom: '20px',
               }}>
@@ -194,7 +238,7 @@ export default function Courses() {
                       <ChevronRight size={10} color="white" />
                     </div>
                     <span style={{
-                      fontSize: '0.87rem',
+                      fontSize: '0.85rem',
                       color: course.popular ? '#374151' : 'rgba(255,255,255,0.75)',
                       fontWeight: 500,
                     }}>
@@ -248,6 +292,67 @@ export default function Courses() {
               </a>
             </div>
           ))}
+        </div>
+
+        {/* NTSA Fees Section */}
+        <div
+          className="scroll-anim anim-hidden"
+          style={{
+            marginTop: '60px',
+            background: 'rgba(255,255,255,0.04)',
+            border: '1px solid rgba(255,255,255,0.1)',
+            borderRadius: '16px',
+            padding: '32px',
+          }}
+        >
+          <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '24px' }}>
+            <AlertTriangle size={20} color="#F59E0B" />
+            <div style={{
+              fontFamily: 'Bebas Neue',
+              fontSize: '1.5rem',
+              color: 'white',
+              letterSpacing: '0.03em',
+            }}>
+              NTSA Fees <span style={{ color: 'rgba(255,255,255,0.4)', fontSize: '1rem' }}>(Not Inclusive)</span>
+            </div>
+          </div>
+          <p style={{ color: 'rgba(255,255,255,0.5)', fontSize: '0.88rem', marginBottom: '20px', lineHeight: 1.6 }}>
+            The following NTSA fees are paid separately and are not included in the course fees above.
+          </p>
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
+            {ntsaFees.map((nf, i) => (
+              <div
+                key={i}
+                style={{
+                  background: 'rgba(255,255,255,0.06)',
+                  borderRadius: '10px',
+                  padding: '16px',
+                  textAlign: 'center',
+                  border: '1px solid rgba(255,255,255,0.08)',
+                }}
+              >
+                <div style={{
+                  fontFamily: 'Bebas Neue',
+                  fontSize: '1.6rem',
+                  color: '#F59E0B',
+                  lineHeight: 1,
+                  marginBottom: '6px',
+                }}>
+                  KSh {nf.fee}
+                </div>
+                <div style={{
+                  fontFamily: 'Barlow Condensed',
+                  fontWeight: 600,
+                  fontSize: '0.75rem',
+                  color: 'rgba(255,255,255,0.5)',
+                  letterSpacing: '0.05em',
+                  lineHeight: 1.3,
+                }}>
+                  {nf.item}
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>

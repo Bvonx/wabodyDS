@@ -186,11 +186,10 @@ export default function RegisterPage() {
                   className="w-full px-4 py-3 border border-gray-300 rounded focus:ring-2 focus:ring-red-500 focus:border-transparent outline-none transition-all text-gray-700"
                 >
                   <option value="" disabled>-Select Class-</option>
-                  <option value="Class A (Motorbikes)">Class A (Motorbikes)</option>
-                  <option value="Class B (Light Vehicles)">Class B (Light Vehicles)</option>
-                  <option value="Class C (Heavy Vehicles)">Class C (Heavy Vehicles)</option>
-                  <option value="Class D (Van/Bus)">Class D (Van/Bus)</option>
-                  <option value="Refresher Course">Refresher Course</option>
+                  <option value="A2 (Motorbike) - KSh 10,000">A2 — Motorbike (KSh 10,000)</option>
+                  <option value="B3 (PSV) - KSh 10,000">B3 — PSV (KSh 10,000)</option>
+                  <option value="B (Light Vehicle) - KSh 15,000">B — Light Vehicle (KSh 15,000)</option>
+                  <option value="D1 (Van) - KSh 10,000">D1 — Van (KSh 10,000)</option>
                 </select>
               </div>
 
@@ -217,9 +216,8 @@ export default function RegisterPage() {
                   className="w-full px-4 py-3 border border-gray-300 rounded focus:ring-2 focus:ring-red-500 focus:border-transparent outline-none transition-all text-gray-700"
                 >
                   <option value="" disabled>Select Branch</option>
-                  <option value="Uthiru">Uthiru (Head Office)</option>
-                  <option value="Lower Kabete">Lower Kabete</option>
-                  <option value="Dumbuini">Dumbuini</option>
+                  <option value="Uthiru">Uthiru — Behind Post Office</option>
+                  <option value="Lower Kabete">Lower Kabete — Opp. Zilah's Mart</option>
                 </select>
               </div>
 

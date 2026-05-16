@@ -30,32 +30,23 @@ export default function Locations() {
     {
       name: 'Uthiru Branch',
       detail: 'Behind the Post Office',
-      landmark: 'Near Uthiru Post Office',
+      landmark: 'Uthiru, Nairobi',
       mapsUrl: 'https://maps.app.goo.gl/eh2xwi5DU3Vfd3Ee7',
       color: 'var(--red)',
       number: '01',
     },
     {
       name: 'Lower Kabete Branch',
-      detail: 'Opposite Zillah\'s Minimart',
-      landmark: 'Along Lower Kabete Road',
+      detail: 'Opposite Zilah\'s Mart',
+      landmark: 'Lower Kabete Road, Nairobi',
       mapsUrl: 'https://maps.app.goo.gl/eh2xwi5DU3Vfd3Ee7',
       color: 'var(--blue)',
       number: '02',
-    },
-    {
-      name: 'Dumbuini Branch',
-      detail: 'Next to Acacia Green Academy',
-      landmark: 'Dumbuini Area, Nairobi',
-      mapsUrl: 'https://maps.app.goo.gl/eh2xwi5DU3Vfd3Ee7',
-      color: '#059669',
-      number: '03',
     },
   ]
 
   const contacts = [
     { label: 'Primary Line', number: '0721 913 088', href: 'tel:0721913088' },
-    { label: 'Secondary Line', number: '0719 180 046', href: 'tel:0719180046' },
     { label: 'WhatsApp', number: '0746 641 706', href: 'https://wa.me/254746641706' },
   ]
 
@@ -82,7 +73,7 @@ export default function Locations() {
               marginTop: '12px',
             }}
           >
-            3 Convenient <span style={{ color: 'var(--red)' }}>Locations</span>
+            2 Convenient <span style={{ color: 'var(--red)' }}>Locations</span>
           </h2>
           <p
             className="scroll-anim anim-hidden delay-200"
@@ -92,7 +83,7 @@ export default function Locations() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6" style={{ marginBottom: '60px' }}>
+        <div className="grid md:grid-cols-2 gap-6" style={{ marginBottom: '60px', maxWidth: '700px', margin: '0 auto 60px' }}>
           {locations.map((loc, i) => (
             <div
               key={i}

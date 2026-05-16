@@ -6,7 +6,7 @@ export default function WhyUs() {
   const ref = useRef<HTMLElement>(null)
   const [dbStats, setDbStats] = useState<Partial<SiteSettings>>({
     students_count: '500+',
-    locations_count: '3',
+    locations_count: '2',
     days_count: '7',
     instructors_percent: '100%'
   })
@@ -50,11 +50,11 @@ export default function WhyUs() {
   ]
 
   const reasons = [
-    { emoji: '🧑‍🏫', title: 'Patient & Professional Instructors', desc: 'Our instructors are trained to work with learners of all levels, from nervous first-timers to experienced drivers needing a refresher.' },
-    { emoji: '🗺️', title: 'Real Nairobi Road Experience', desc: 'We train on actual Nairobi streets so you\'re prepared for matatu chaos, roundabouts, and everything the city throws at you.' },
-    { emoji: '📋', title: 'NTSA Test Preparation', desc: 'Our curriculum is aligned with the NTSA driving test requirements, giving you the best chance of passing first time.' },
-    { emoji: '💸', title: 'Affordable & Transparent Pricing', desc: 'No hidden fees. Clear pricing for group and private sessions with options to suit every budget.' },
-    { emoji: '📱', title: 'Easy to Reach Us', desc: 'WhatsApp, phone call, or walk-in — booking a session with Wabody is fast, easy, and friendly.' },
+    { emoji: '🧑‍🏫', title: 'Experienced & Certified Instructors', desc: 'All our instructors are fully certified and experienced professionals, trained to work with learners of all levels with patience and expertise.' },
+    { emoji: '🏟️', title: 'Ample Training Space', desc: 'We provide spacious, well-maintained training grounds so you can practice maneuvers safely and build confidence before hitting the road.' },
+    { emoji: '💸', title: 'Highly Discounted Rates', desc: 'Get quality driving education at the most competitive prices in Nairobi. No hidden fees — transparent pricing for every course.' },
+    { emoji: '📋', title: 'Comprehensive Driving Curriculum', desc: 'Our curriculum covers everything from theory to practical, aligned with the NTSA new driving curriculum for the best chance of passing first time.' },
+    { emoji: '🪪', title: 'Smart Driving License Processing', desc: 'We handle the full NTSA license processing for you — from PDL application to Smart Card Driving License, making the process smooth and hassle-free.' },
     { emoji: '🏆', title: 'Proven Track Record', desc: 'Hundreds of graduates are driving confidently across Nairobi thanks to Wabody training. Join the family.' },
   ]
 

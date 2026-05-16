@@ -312,7 +312,7 @@ export default function Hero() {
             <div className="anim-hidden delay-500" style={{ display: 'flex', gap: '32px', flexWrap: 'wrap' }}>
               {[
                 { icon: <Users size={20} />, value: '500+', label: 'Graduates' },
-                { icon: <Award size={20} />, value: '3', label: 'Locations' },
+                { icon: <Award size={20} />, value: '2', label: 'Locations' },
                 { icon: <Shield size={20} />, value: '100%', label: 'Certified' },
               ].map((stat, i) => (
                 <div key={i} style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>

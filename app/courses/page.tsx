@@ -12,9 +12,7 @@ export default function CoursesPage() {
       category: 'MotorCycles',
       image: '/course-motorbike.png',
       rows: [
-        { class: 'A2', details: '(18 years) above 50 cc', rates: '8,000' },
-        { class: 'A3', details: '(21 years) above 100cc [PSV/COURIER]', rates: '5,000' },
-        { class: 'A2/A3', details: 'Theory & Test Only', rates: '5,000' },
+        { class: 'A2', details: 'Motorbike (above 50cc)', rates: '10,000' },
       ]
     },
     {
@@ -22,10 +20,7 @@ export default function CoursesPage() {
       category: 'Cars',
       image: '/course-car.png',
       rows: [
-        { class: 'B', details: 'Light Manual (18 years)', rates: '14,000' },
-        { class: 'B', details: 'B Light Auto(18 years)', rates: '14,000' },
-        { class: 'B', details: 'B Light Manual/Half Course/2 driving lessons', rates: '6,500' },
-        { class: 'B1', details: 'B Light Auto/Half Course/2 driving lessons', rates: '6,500' },
+        { class: 'B', details: 'Light Automatic / Manual Vehicle', rates: '15,000' },
       ]
     },
     {
@@ -51,11 +46,8 @@ export default function CoursesPage() {
       category: 'Vans',
       image: '/course-truck.png', // Using truck image for vans as well or similar
       rows: [
-        { class: 'D', details: 'D1 (Van 22 years) up to 14 seater [PSV] (4 Years Experience/Endorsement)', rates: '8,500' },
-        { class: 'D', details: 'B Professional (21 years) Uber/Taxi (3 years experience) Endorsement', rates: '6,500' },
-        { class: 'D1', details: 'Bus/PSV Endorsement', rates: '8,500' },
-        { class: 'D2', details: 'Taxi/PSV Endorsement', rates: '6,500' },
-        { class: 'D', details: 'PSV Full Course', rates: '14,000' },
+        { class: 'D1', details: 'Van (up to 14 seater)', rates: '10,000' },
+        { class: 'B3', details: 'PSV Endorsement', rates: '10,000' },
       ]
     },
     {

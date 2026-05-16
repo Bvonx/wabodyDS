@@ -7,7 +7,7 @@ import Link from 'next/link'
 
 export default function About() {
   const ref = useRef<HTMLElement>(null)
-  const [aboutText, setAboutText] = useState('Wabody Driving School was built on one promise — to produce confident, safe, and skilled drivers. We operate across three convenient Nairobi locations and offer flexible schedules to fit your lifestyle.')
+  const [aboutText, setAboutText] = useState('Wabody Driving School was built on one promise — to produce confident, safe, and skilled drivers. We operate across two convenient Nairobi locations and offer flexible schedules to fit your lifestyle.')
 
   useEffect(() => {
     const loadSettings = async () => {

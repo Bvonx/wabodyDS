@@ -341,9 +341,8 @@ export default function Contact() {
                           onBlur={e => e.target.style.borderColor = 'rgba(255,255,255,0.12)'}
                         >
                           <option value="" style={{ background: '#1a1a2e' }}>Select branch</option>
-                          <option value="uthiru" style={{ background: '#1a1a2e' }}>Uthiru</option>
-                          <option value="kabete" style={{ background: '#1a1a2e' }}>Lower Kabete</option>
-                          <option value="dumbuini" style={{ background: '#1a1a2e' }}>Dumbuini</option>
+                          <option value="uthiru" style={{ background: '#1a1a2e' }}>Uthiru — Behind Post Office</option>
+                          <option value="kabete" style={{ background: '#1a1a2e' }}>Lower Kabete — Opp. Zilah's Mart</option>
                         </select>
                       </div>
                       <div>
@@ -357,9 +356,10 @@ export default function Contact() {
                           onBlur={e => e.target.style.borderColor = 'rgba(255,255,255,0.12)'}
                         >
                           <option value="" style={{ background: '#1a1a2e' }}>Select course</option>
-                          <option value="beginner" style={{ background: '#1a1a2e' }}>Beginner Course</option>
-                          <option value="full" style={{ background: '#1a1a2e' }}>Full License Package</option>
-                          <option value="private" style={{ background: '#1a1a2e' }}>Private Lessons</option>
+                          <option value="a2-motorbike" style={{ background: '#1a1a2e' }}>A2 — Motorbike (KSh 10,000)</option>
+                          <option value="b3-psv" style={{ background: '#1a1a2e' }}>B3 — PSV (KSh 10,000)</option>
+                          <option value="b-light" style={{ background: '#1a1a2e' }}>B — Light Vehicle (KSh 15,000)</option>
+                          <option value="d1-van" style={{ background: '#1a1a2e' }}>D1 — Van (KSh 10,000)</option>
                         </select>
                       </div>
                     </div>

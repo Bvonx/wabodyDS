@@ -85,7 +85,7 @@ export default function Footer() {
               </div>
             </div>
             <p style={{ color: 'rgba(255,255,255,0.45)', fontSize: '0.9rem', lineHeight: 1.8, maxWidth: '340px', marginBottom: '20px' }}>
-              Smart Drivers Start Here. Serving Nairobi's Westlands corridor with professional driving instruction across three convenient locations.
+              Smart Drivers Start Here. Professional driving instruction across two convenient Nairobi locations — Uthiru and Lower Kabete.
             </p>
             <div style={{ display: 'flex', gap: '10px' }}>
               {[
@@ -127,8 +127,7 @@ export default function Footer() {
             <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
               {[
                 'Uthiru — Behind Post Office',
-                'Lower Kabete — Opp. Zillah\'s',
-                'Dumbuini — Next to Acacia Academy',
+                'Lower Kabete — Opp. Zilah\'s Mart',
               ].map((loc, i) => (
                 <div key={i} style={{ display: 'flex', gap: '8px', alignItems: 'flex-start' }}>
                   <MapPin size={14} color="var(--red)" style={{ flexShrink: 0, marginTop: '2px' }} />
@@ -146,7 +145,6 @@ export default function Footer() {
             <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
               {[
                 { number: '0721 913 088', href: 'tel:0721913088' },
-                { number: '0719 180 046', href: 'tel:0719180046' },
                 { number: '0746 641 706', href: 'tel:0746641706' },
               ].map((c, i) => (
                 <a
