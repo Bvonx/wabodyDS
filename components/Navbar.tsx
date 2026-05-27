@@ -45,8 +45,9 @@ export default function Navbar() {
       <nav
         className="sticky top-0 z-50 transition-all duration-300"
         style={{
-          background: scrolled ? 'rgba(255, 255, 255, 0.98)' : 'rgba(255, 255, 255, 1)',
-          backdropFilter: 'blur(10px)',
+          background: scrolled ? 'rgba(255, 255, 255, 0.75)' : 'rgba(255, 255, 255, 0.3)',
+          backdropFilter: 'blur(16px)',
+          WebkitBackdropFilter: 'blur(16px)',
           boxShadow: scrolled ? '0 4px 30px rgba(0,0,0,0.08)' : '0 1px 3px rgba(0,0,0,0.05)',
         }}
       >

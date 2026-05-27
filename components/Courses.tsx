@@ -263,7 +263,7 @@ export default function Courses() {
               </div>
 
               <a
-                href="#contact"
+                href="/courses"
                 style={{
                   display: 'block',
                   textAlign: 'center',
@@ -288,7 +288,7 @@ export default function Courses() {
                   e.currentTarget.style.transform = 'scale(1)'
                 }}
               >
-                Enroll Now
+                View More
               </a>
             </div>
           ))}
