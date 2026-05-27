@@ -87,7 +87,7 @@ export default function About() {
               {/* Video/Image Area */}
               <div className="relative aspect-video group cursor-pointer overflow-hidden bg-black">
                 <Image 
-                  src="/about-car.png" 
+                  src="/about-car.webp" 
                   alt="Wabody Driving School Car" 
                   fill
                   className="object-cover opacity-90 transition-transform duration-700 group-hover:scale-105"

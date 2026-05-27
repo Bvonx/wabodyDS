@@ -67,7 +67,7 @@ export default function RegisterPage() {
         <div 
           className="absolute inset-0 z-0"
           style={{
-            backgroundImage: 'url(/registration-bg.png)',
+            backgroundImage: 'url(/registration-bg.webp)',
             backgroundSize: 'cover',
             backgroundPosition: 'center',
           }}

@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { ChevronDown, Shield, Award, Users } from 'lucide-react'
+import Image from 'next/image'
 import { fetchSiteSettings } from '@/lib/supabase'
 
 export default function Hero() {
@@ -45,7 +46,7 @@ export default function Hero() {
         style={{
           position: 'absolute',
           inset: 0,
-          backgroundImage: 'url(/hero-bg.png)',
+          backgroundImage: 'url(/hero-bg.webp)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundRepeat: 'no-repeat',
@@ -105,7 +106,7 @@ export default function Hero() {
               bottom: '10px',
               left: 0,
               width: '200%',
-              backgroundImage: 'url(/road-texture.png)',
+              backgroundImage: 'url(/road-texture.webp)',
               backgroundSize: '50% 100%',
               backgroundRepeat: 'repeat-x',
               backgroundPosition: 'center',
@@ -186,9 +187,11 @@ export default function Hero() {
             filter: 'drop-shadow(0 4px 12px rgba(0,0,0,0.6))',
           }}
         >
-          <img
-            src="/car-topdown.png"
+          <Image
+            src="/car-topdown.webp"
             alt="Driving car"
+            width={70}
+            height={35}
             style={{
               width: '100%',
               height: '100%',
@@ -221,9 +224,11 @@ export default function Hero() {
             opacity: 0.85,
           }}
         >
-          <img
-            src="/car-topdown.png"
+          <Image
+            src="/car-topdown.webp"
             alt="Driving car 2"
+            width={55}
+            height={28}
             style={{
               width: '100%',
               height: '100%',

@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
+import Image from 'next/image'
 import { Check } from 'lucide-react'
 
 export default function CoursesPage() {
@@ -10,7 +11,7 @@ export default function CoursesPage() {
     {
       title: 'CLASS A',
       category: 'MotorCycles',
-      image: '/course-motorbike.png',
+      image: '/course-motorbike.webp',
       rows: [
         { class: 'A2', details: 'Motorbike (above 50cc)', rates: '10,000' },
       ]
@@ -18,7 +19,7 @@ export default function CoursesPage() {
     {
       title: 'CLASS B',
       category: 'Cars',
-      image: '/course-car.png',
+      image: '/course-car.webp',
       rows: [
         { class: 'B', details: 'Light Automatic / Manual Vehicle', rates: '15,000' },
       ]
@@ -26,7 +27,7 @@ export default function CoursesPage() {
     {
       title: 'CLASS C',
       category: 'Trucks',
-      image: '/course-truck.png',
+      image: '/course-truck.webp',
       rows: [
         { class: 'C', details: 'C1 Light trucks (22 years)', rates: '14,000' },
         { class: 'C1 + B1', details: 'C1 + B1 (22 years) Combination', rates: '20,000' },
@@ -36,7 +37,7 @@ export default function CoursesPage() {
     {
       title: 'Refresher courses minimum of 5 lessons',
       category: 'All Classes',
-      image: '/course-refresher.png',
+      image: '/course-refresher.webp',
       rows: [
         { class: 'All', details: 'Refresher courses minimum of 5 lessons', rates: '1,000/Lesson' },
       ]
@@ -44,7 +45,7 @@ export default function CoursesPage() {
     {
       title: 'CLASS D',
       category: 'Vans',
-      image: '/course-truck.png', // Using truck image for vans as well or similar
+      image: '/course-truck.webp', // Using truck image for vans as well or similar
       rows: [
         { class: 'D1', details: 'Van (up to 14 seater)', rates: '10,000' },
         { class: 'B3', details: 'PSV Endorsement', rates: '10,000' },
@@ -53,7 +54,7 @@ export default function CoursesPage() {
     {
       title: 'VIP COURSE',
       category: 'CLASS B ALL INCLUSIVE',
-      image: '/course-vip.png',
+      image: '/course-vip.webp',
       rows: [
         { class: 'B', details: 'All Inclusive', rates: '25,000' },
       ]
@@ -76,9 +77,11 @@ export default function CoursesPage() {
           <div key={idx} className="grid md:grid-cols-2 gap-12 items-center">
             {/* Image on left for odd, right for even? No, the image shows all images on left */}
             <div className="flex justify-center">
-              <img 
+              <Image 
                 src={section.image} 
                 alt={section.title} 
+                width={400}
+                height={300}
                 className="max-w-full h-auto object-contain max-h-[300px]"
               />
             </div>
@@ -206,7 +209,7 @@ export default function CoursesPage() {
 
       {/* Bottom CTA */}
       <section className="bg-black py-12 relative overflow-hidden">
-        <div className="absolute inset-0 bg-[url('/road-texture.png')] opacity-10" />
+        <div className="absolute inset-0 bg-[url('/road-texture.webp')] opacity-10" />
         <div className="max-w-6xl mx-auto px-4 relative z-10 flex flex-col md:flex-row items-center justify-between gap-8">
           <h2 className="text-2xl md:text-3xl text-white font-bebas tracking-wide">
             Smart Drivers Start Here! Lets Get You On The Road

@@ -60,11 +60,12 @@ export default function CarShowcase() {
           }}
         >
           <Image 
-            src="/wabody-van-premium.png" 
+            src="/wabody-van-premium.webp" 
             alt="Wabody Driving School Premium Van" 
             fill
             className="object-cover"
             sizes="(max-width: 768px) 100vw, 1200px"
+            priority
             style={{ transition: 'transform 0.7s ease' }}
             onMouseEnter={e => e.currentTarget.style.transform = 'scale(1.05)'}
             onMouseLeave={e => e.currentTarget.style.transform = 'scale(1)'}
